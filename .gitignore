@@ -1,0 +1,15 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.env*
+.claude/settings.local.json
+CLAUDE.local.md
+media-raw/
+/index.html
+/apartments/
+/care/
+/people/
+/visiting/
+/plain/
+/diary/

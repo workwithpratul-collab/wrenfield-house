@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+<!-- part head -->
+    <title>Wrenfield House: assisted living in Lancaster, Pennsylvania</title>
+    <meta name="description" content="Assisted living where her own things come too. See them in the room, see what fits, see every cost, and come for lunch. A concept site." />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/home.css" />
+    <script type="module" src="/src/home.js"></script>
+  </head>
+  <body class="home" data-up="./">
+<!-- part top -->
+    <main id="main">
+      <section class="room" id="room" aria-labelledby="h1">
+        <picture aria-hidden="true"><source media="(max-aspect-ratio: 4/5)" srcset="./room/empty-p.webp" /><img src="./room/empty-d.webp" alt="" width="1920" height="1080" fetchpriority="high" /></picture>
+        <canvas id="view" aria-hidden="true"></canvas>
+        <h1 id="h1">Assisted living where her own things come too</h1>
+        <div class="bring"><h2>What would she bring?</h2><div class="things" role="group" aria-label="What would she bring?">
+<!-- list things -->
+        </div></div>
+      </section>
+      <section class="fit" id="fit" aria-labelledby="h-fit">
+        <h2 id="h-fit">Will it all fit?</h2>
+        <p class="lead" id="verdict" aria-live="polite"></p>
+        <div class="plans" role="group" aria-label="Choose an apartment">
+<!-- list rooms -->
+        </div>
+        <p class="small">Drawn to scale. Measure her furniture before you decide.</p>
+      </section>
+      <section class="care" id="care" aria-labelledby="h-care">
+        <h2 id="h-care">Help with what she needs, and nothing else</h2>
+        <div class="help" role="group" aria-label="What does she need help with?">
+<!-- list help -->
+        </div>
+        <div class="day" aria-live="polite"><p id="knock"></p><p class="bill"><span id="billname"></span> <b id="bill"></b></p><p class="small">The middle price for assisted living in the United States was <!-- list median --> a month in 2025. <a href="https://www.carescout.com/cost-of-care">Source: CareScout</a>. Ours are sample prices.</p></div>
+      </section>
+      <section class="two" aria-labelledby="h-two">
+        <h2 id="h-two">Two worries, one answer</h2>
+        <div class="pair"><p class="her"><span>She may be thinking</span>It will not be my home.</p><p class="you"><span>You may be thinking</span>She will be lonely.</p><p class="ans">Her things, her door and her key. There is company in the dining room when she wants it, and lunch at her door when she does not.</p></div>
+        <div class="pair"><p class="her"><span>She may be thinking</span>They will tell me when to get up.</p><p class="you"><span>You may be thinking</span>Nobody will notice if something is wrong.</p><p class="ans">She gets up when she likes. If nobody has seen her by ten, somebody knocks.</p></div>
+        <div class="pair"><p class="her"><span>She may be thinking</span>My children will stop coming.</p><p class="you"><span>You may be thinking</span>I am giving up on her.</p><p class="ans">There are no visiting hours. Come at breakfast, stay the night in the guest room, bring the children for lunch.</p></div>
+      </section>
+      <section class="night" id="night" aria-labelledby="h-night">
+        <picture aria-hidden="true"><source media="(max-aspect-ratio: 4/5)" srcset="./room/night-p.webp" /><img src="./room/night-d.webp" alt="" width="1920" height="1080" loading="lazy" /></picture>
+        <picture class="lit" aria-hidden="true"><source media="(max-aspect-ratio: 4/5)" srcset="./room/lit-p.webp" /><img src="./room/lit-d.webp" alt="" width="1920" height="1080" loading="lazy" /></picture>
+        <div class="head"><h2 id="h-night">Three in the morning</h2><p>Two aides and a nurse stay awake all night.</p></div>
+        <div class="foot"><ol id="steps" aria-live="polite">
+<!-- list night -->
+        </ol><button type="button" class="go" id="press">She presses her button</button></div>
+      </section>
+      <section class="later" aria-labelledby="h-later">
+        <h2 id="h-later">What changes later</h2>
+        <div><h3>If she needs more care than we can give</h3><p>We tell you as soon as we see it coming, and in writing at least 30 days before anything changes. Pennsylvania requires that notice. We help you find the next place, and we go with her on the first day.</p></div>
+        <div><h3>If the money runs low</h3><p>Tell us early. Medicare does not pay for assisted living, and what Medicaid pays for depends on the state. We sit down with you before you sign, and again every year.</p></div>
+      </section>
+      <section class="lunch" id="lunch" aria-labelledby="h-lunch">
+        <h2 id="h-lunch">Come for lunch</h2>
+        <p class="lead">Tell us a dish she loves, and we will cook it that day.</p>
+        <form id="form" novalidate>
+          <fieldset class="days"><legend>Which day?</legend><div id="days"></div><p class="err" id="e-day"></p></fieldset>
+          <p class="dish-day" id="on" aria-live="polite"></p>
+          <div class="fld wide"><label for="dish">A dish she loves</label><input id="dish" maxlength="120" placeholder="Her own mother’s chicken corn soup" /></div>
+          <div class="fld"><label for="avoid">Anything she cannot eat?</label><input id="avoid" maxlength="120" /></div>
+          <div class="fld"><label for="guests">Who is coming?</label><select id="guests"><option>The two of us</option><option>Just me first</option><option>The whole family</option></select></div>
+          <div class="fld"><label for="who">Your name</label><input id="who" autocomplete="name" aria-describedby="e-who" /><p class="err" id="e-who"></p></div>
+          <div class="fld"><label for="phone">Your phone</label><input id="phone" type="tel" autocomplete="tel-national" aria-describedby="e-phone" /><p class="err" id="e-phone"></p></div>
+          <button class="go">Save us two seats</button>
+        </form>
+        <div class="sent" id="sent" hidden><h3 tabindex="-1"></h3><p>This is a concept, so it stays in this browser and nobody will call you. In a real house the cook would see it this afternoon.</p><a href="diary/">See the lunch diary</a></div>
+      </section>
+    </main>
+<!-- part end -->
+  </body>
+</html>
