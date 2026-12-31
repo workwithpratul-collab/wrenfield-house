@@ -11,6 +11,7 @@ h1, h2, h3 { font-family: var(--big); font-weight: 700; line-height: 1; letter-s
 ul, ol { list-style: none; } b { font-weight: 600; } [hidden] { display: none !important; }
 button, input, select { font: inherit; color: inherit; border-radius: 0; } button { cursor: pointer; background: none; border: 0; padding: 0; text-align: inherit; }
 img { display: block; max-width: 100%; height: auto; } a { color: inherit; text-underline-offset: 0.2em; }
+h3[tabindex="-1"]:focus { outline: 0 !important; box-shadow: none !important; }
 :focus-visible { outline: 4px solid #0a58c4; outline-offset: 3px; box-shadow: 0 0 0 3px #fff; }
 .skip { position: fixed; left: 1rem; top: -6rem; z-index: 60; background: #000; color: #fff; padding: 0.7rem 1rem; } .skip:focus { top: 0.3rem; }
 .go { display: inline-flex; align-items: center; justify-content: center; min-height: 3.5rem; padding: 0.4rem 1.7rem; border-radius: 0.5rem; background: var(--brick); color: #fff; font-weight: 600; font-size: 1.1rem; text-decoration: none; line-height: 1.2; } .go:hover { background: #6d2a19; }
